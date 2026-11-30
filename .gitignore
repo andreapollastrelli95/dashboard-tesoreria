@@ -10,3 +10,15 @@ __pycache__/
 
 .DS_Store
 Thumbs.db
+
+# Segreti e dati: mai nel repository
+.env
+.env.*
+!.env.example
+*.env
+*token*.txt
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+ACCESSO*.txt
